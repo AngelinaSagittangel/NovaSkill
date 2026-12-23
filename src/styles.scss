@@ -947,6 +947,7 @@ input[type="range"] {
   display: grid;
   place-items: center;
   min-height: 220px;
+  margin-top: 8px;
 }
 .orbit {
   position: absolute;
@@ -1618,7 +1619,6 @@ a:focus-visible {
   .recommendation-visual {
     transform: none;
     min-height: 200px;
-    margin-top: 8px;
   }
   .orbit-one {
     width: 145px;
